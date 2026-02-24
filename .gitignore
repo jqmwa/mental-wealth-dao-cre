@@ -1,0 +1,7 @@
+node_modules/
+.env
+out/
+cache/
+.cre_build_tmp.js
+bun.lock
+*.lock

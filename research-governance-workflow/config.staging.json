@@ -1,0 +1,10 @@
+{
+  "schedule": "0 0 */6 * * *",
+  "metaTransparencyUrl": "https://transparency.meta.com/api/v1/community-standards-enforcement",
+  "pubmedSearchUrl": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=20&sort=relevance&term=algorithmic+harm+adolescent+mental+health+social+media",
+  "newsFeedUrl": "https://newsapi.org/v2/everything?q=social+media+harm+teen+mental+health&sortBy=relevancy&pageSize=20&apiKey=PLACEHOLDER",
+  "chainSelectorName": "ethereum-testnet-sepolia",
+  "gasLimit": "500000",
+  "treasuryAddress": "0x0000000000000000000000000000000000000001",
+  "governanceContractAddress": "0x04BB2d28C1d612523C884D70717d6A9F4bcbbD3A"
+}

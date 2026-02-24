@@ -1,0 +1,10 @@
+# ==========================================================================
+# CRE PROJECT CONFIGURATION
+# ==========================================================================
+# Mental Wealth DAO Research + Governance Agent
+# Chainlink Convergence Hackathon — #cre-ai track
+
+staging-settings:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia
+      url: https://ethereum-sepolia-rpc.publicnode.com
